@@ -1,0 +1,13 @@
+anthropic>=0.40
+openai>=1.50
+requests>=2.31
+numpy>=1.26
+sentence-transformers>=3.0
+
+# Optional but recommended for nicer terminal output (colors, markdown, panels).
+# If missing, the CLI falls back to plain text.
+rich>=13.0
+
+# Optional: enables tab completion on slash commands and persistent history.
+# Falls back to plain input() if missing.
+prompt_toolkit>=3.0
